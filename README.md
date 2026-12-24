@@ -1,5 +1,7 @@
 # manyan-pyspec
 
+> The maintained copy now lives in [soasme/manyan](https://github.com/soasme/manyan/tree/main/examples/pyspec) under `examples/pyspec`. This repository stays up but gets no new changes.
+
 **EXPERIMENTAL.** This is a demo. The language and the API can change or go away.
 
 manyan-pyspec is a spec language that has Python's syntax and TLA+'s meaning.
