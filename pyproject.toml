@@ -1,0 +1,21 @@
+[project]
+name = "manyan-pyspec"
+version = "0.1.0"
+description = "Experimental Python-syntax front end for TLA+ on Manyan's IR"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["manyan>=0.35.0"]
+
+[project.scripts]
+manyan-pyspec = "manyan_pyspec.__main__:main"
+
+[build-system]
+requires = ["uv_build>=0.10,<0.11"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest", "ty"]
+
+[tool.ty.src]
+exclude = ["examples"]  # specs are read, never run: their names are not Python's
